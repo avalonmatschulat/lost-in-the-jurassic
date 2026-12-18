@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #14251c;
+    color: #f5f0df;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #d6b76c;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #d6b76c;
+}
+
+p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+a {
+    display: inline-block;
+    background-color: #486b4e;
+    color: white;
+    padding: 14px 22px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+}
+
+a:hover {
+    background-color: #b08a45;
+    color: #14251c;
+}
+
+.ending {
+    color: #d6b76c;
+    font-size: 25px;
+}
+
+
+
+5. Scroll down.
+6. Click Commit changes.
